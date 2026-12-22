@@ -12,8 +12,6 @@ On March 20, 2026, I sat down at 3pm and entered a flow state that lasted five h
 
 This is what FlowLabs looks like when it works.
 
-![Full session heart rate trace — 5 hours, annotated with cognitive events](/images/flowlabs/proof-session-hr-trace.png)
-
 ---
 
 ## The Four Streams

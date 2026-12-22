@@ -36,7 +36,7 @@ The session started with routine infrastructure work. Heart rate stable at 68. C
 
 Around 4:30pm, the work shifted. I started building voice-extract — a tool that pulls linguistic fingerprints from a corpus of writing. Heart rate climbed to 78 and stayed there. Not stress. Engagement. The kind of sustained elevation that Csikszentmihalyi's research associates with optimal challenge-skill balance.
 
-At 5:15pm, the client call came in. Pat Christian, stress situation. Heart rate spiked to 120 bpm in the first two minutes. I watched it happen on the Garmin in real time. A year ago, that spike would have destabilized me — I would have felt attacked, gone defensive, lost the thread. Instead I stayed flat. Regulated. Handled the call, de-escalated, moved on.
+At 5:15pm, a stressful call came in. Heart rate spiked to 120 bpm in the first two minutes. I watched it happen on the Garmin in real time. A year ago, that spike would have destabilized me — I would have felt attacked, gone defensive, lost the thread. Instead I stayed flat. Regulated. Handled the call, de-escalated, moved on.
 
 Heart rate returned to 82 within four minutes of hanging up. That recovery time is the data point. Not the spike — anyone's heart rate spikes on a stressful call. The speed of return tells you whether the nervous system is regulated or still fighting.
 
